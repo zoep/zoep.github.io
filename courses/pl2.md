@@ -147,6 +147,17 @@ the [course repository](https://github.com/zoep/PL2/tree/main/lectures/Rocq).
   </div>
 </div>
 
+<div class="syllabus-entry">
+  <div class="entry-label">Section 8</div>
+  <div class="entry-body">
+    <div class="entry-title">Introduction to Type Systems II: References, Recursive Types, and Polymorphism</div>
+    <div class="entry-desc">References: static and dynamic semantics with memory locations, and type soundness. Isorecursive types, a well-typed fixed-point operator, and algebraic data types. Polymorphism: System F, its metatheory, parametricity, and type erasure. Type reconstruction, let-polymorphism (Hindley–Milner), and the value restriction.</div>
+    <div class="entry-links">
+      <a href="{{ '/assets/courses/pl2/slides/08-typesys-2.pdf' | relative_url }}">Slides (PDF)</a>
+    </div>
+  </div>
+</div>
+
 ## Assignments
 
 Read the instructions at the top of each file before you start. Only the tactics
