@@ -2,6 +2,7 @@ title: Zoe Paraskevopoulou
 description: Assistant Professor, National Technical University of Athens
 url: "https://zoep.github.io"
 baseurl: ""
+timezone: Europe/Athens
 
 markdown: kramdown
 permalink: /blog/:year/:month/:day/:title/
