@@ -1,7 +1,7 @@
 ---
 layout: post
 title: "The CertiRocq Verified Compiler"
-image: /assets/img/certirocq-pipeline-card.png
+image: /assets/img/certirocq-pipeline-card-v2.png
 thumbnail: /assets/img/certirocq-icon.jpg
 ---
 
