@@ -256,20 +256,21 @@ The setup is the following:
 
 | Program | C compiler | CertiRocq | + new passes | ocamlopt | flambda ‑O3 | ÷ flambda |
 |:--|:--|--:|--:|--:|--:|--:|
-| CertiRocq compiling itself | clang ‑O2 | 113,200 | 99,700 | 107,600 | 104,200 | 0.96 |
-| | CompCert | 152,500 | 126,000 | 107,600 | 104,200 | 1.21 |
-| VeriStar, hard problem | clang ‑O2 | 9.62 | 4.95 | 6.10 | 5.96 | 0.83 |
-| | CompCert | 13.4 | 6.90 | 6.10 | 5.96 | 1.16 |
-| Graph coloring | clang ‑O2 | 4.80 | 3.65 | 3.10 | 2.98 | 1.22 |
-| | CompCert | 5.52 | 3.69 | 3.10 | 2.98 | 1.24 |
+| CertiRocq compiling itself | clang ‑O2 | 82,500 | 69,400 | 62,100 | 61,300 | 1.13 |
+| | CompCert | 123,300 | 98,500 | 62,100 | 61,300 | 1.61 |
+| VeriStar, hard problem | clang ‑O2 | 9.71 | 4.91 | 6.10 | 5.96 | 0.82 |
+| | CompCert | 14.1 | 7.35 | 6.10 | 5.96 | 1.23 |
+| Graph coloring | clang ‑O2 | 4.80 | 3.68 | 3.08 | 2.89 | 1.28 |
+| | CompCert | 5.98 | 3.98 | 3.08 | 2.89 | 1.38 |
 {: style="border-spacing: 1em 0.3em; margin: 1.5em auto;"}
 
 With the new passes, CertiRocq, when its output is compiled with clang -O2, is
-as fast as OCaml with flambda, or faster, on two of the three programs. It is
-slower on graph coloring (1.22 times the time of flambda). The new passes take
-12% to 49% off CertiRocq's times. Compiling the generated C code with CompCert
-instead of clang makes the times with the new passes 1% to 39% slower.
-Differences of a few percent are within the noise of the measurements.
+faster than OCaml with flambda on VeriStar (0.82 times the time of flambda). It
+is slower on CertiRocq compiling itself (1.13 times) and on graph coloring (1.28
+times). The eight new λ<sub>ANF</sub> passes take 16% to 49% off CertiRocq's
+times. Compiling the generated C code with CompCert instead of clang makes the
+times with the new passes 8% to 50% slower. Differences of a few percent are
+within the noise of the measurements.
 
 
 ## The use of AI
