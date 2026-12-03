@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 450 506" width="450" height="506" role="img" aria-labelledby="title desc" font-family="Source Sans Pro, -apple-system, BlinkMacSystemFont, Segoe UI, Helvetica, Arial, sans-serif">
+  <title id="title">The CertiRocq pipeline</title>
+  <desc id="desc">A Rocq program is quoted to Template, translated to PCUIC, erased to lambda-box, converted to lambda-ANF, optimized and closure-converted to flattened lambda-ANF, and compiled to Clight. A C compiler turns the Clight code into machine code. The first passes, up to lambda-box, come from MetaRocq. The end-to-end theorem covers every pass from Template to Clight.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" markerUnits="userSpaceOnUse" orient="auto">
+      <path d="M0,1 L9,5 L0,9 z" fill="#6b7280"/>
+    </marker>
+  </defs>
+
+  <!-- The two parts of the pipeline -->
+  <rect x="45" y="72" width="390" height="172" rx="10" fill="#f3f4f6"/>
+  <text x="423" y="92" text-anchor="end" font-size="13" font-weight="600" fill="#6b7280">MetaRocq</text>
+  <rect x="45" y="248" width="390" height="190" rx="10" fill="#eff6ff"/>
+  <text x="423" y="268" text-anchor="end" font-size="13" font-weight="600" fill="#1d4ed8">CertiRocq</text>
+
+  <!-- The span of the end-to-end theorem: from Template to Clight -->
+  <path d="M43,80 H32 V430 H43" fill="none" stroke="#15803d" stroke-width="2"/>
+  <text x="20" y="255" transform="rotate(-90 20 255)" text-anchor="middle" font-size="13" font-weight="600" fill="#15803d">end-to-end theorem</text>
+
+  <!-- The languages -->
+  <g fill="#ffffff" stroke="#9ca3af" stroke-width="1.2">
+    <rect x="55" y="16" width="150" height="30" rx="6"/>
+    <rect x="55" y="80" width="150" height="30" rx="6"/>
+    <rect x="55" y="144" width="150" height="30" rx="6"/>
+    <rect x="55" y="208" width="150" height="30" rx="6"/>
+    <rect x="55" y="272" width="150" height="30" rx="6"/>
+    <rect x="55" y="336" width="150" height="30" rx="6"/>
+    <rect x="55" y="400" width="150" height="30" rx="6"/>
+    <rect x="55" y="464" width="150" height="30" rx="6"/>
+  </g>
+  <g text-anchor="middle" font-size="14" font-weight="600" fill="#1f2937">
+    <text x="130" y="36">Rocq program</text>
+    <text x="130" y="100">Template</text>
+    <text x="130" y="164">PCUIC</text>
+    <text x="130" y="226">λ<tspan dy="4" font-size="10.5">□</tspan></text>
+    <text x="130" y="290">λ<tspan dy="4" font-size="10.5">ANF</tspan></text>
+    <text x="130" y="354">flattened λ<tspan dy="4" font-size="10.5">ANF</tspan></text>
+    <text x="130" y="420">Clight</text>
+    <text x="130" y="484">machine code</text>
+  </g>
+
+  <!-- The passes. Dashed: outside the theorem. -->
+  <g stroke="#6b7280" stroke-width="1.4" fill="none" marker-end="url(#arrow)">
+    <line x1="130" y1="46" x2="130" y2="79" stroke-dasharray="4 3"/>
+    <line x1="130" y1="110" x2="130" y2="143"/>
+    <line x1="130" y1="174" x2="130" y2="207"/>
+    <path d="M205,216 C240,204 240,242 207,231"/>
+    <line x1="130" y1="238" x2="130" y2="271"/>
+    <line x1="130" y1="302" x2="130" y2="335"/>
+    <line x1="130" y1="366" x2="130" y2="399"/>
+    <line x1="130" y1="430" x2="130" y2="463" stroke-dasharray="4 3"/>
+  </g>
+  <g font-size="13" fill="#374151">
+    <text x="142" y="66" fill="#6b7280">quote</text>
+    <text x="142" y="131">translation</text>
+    <text x="142" y="195">erasure</text>
+    <text x="244" y="226">λ<tspan dy="3" font-size="10">□</tspan><tspan dy="-3"> passes</tspan></text>
+    <text x="142" y="261">ANF conversion</text>
+    <text x="142" y="323">optimizations, closure conversion, hoisting</text>
+    <text x="142" y="387">C code generation</text>
+    <text x="142" y="455" fill="#6b7280">CompCert, GCC, or Clang</text>
+  </g>
+</svg>

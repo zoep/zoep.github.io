@@ -63,6 +63,27 @@ code {
   border-radius: 3px;
 }
 
+// Code blocks, highlighted by Rouge
+pre.highlight {
+  background: $color-bg-alt;
+  border: 1px solid $color-border;
+  border-radius: 6px;
+  padding: 0.9rem 1rem;
+  margin-bottom: 1rem;
+  overflow-x: auto;
+  font-size: 0.82rem;
+  line-height: 1.45;
+
+  code { background: none; padding: 0; border-radius: 0; font-size: inherit; }
+
+  .c, .c1, .cm, .cs { color: #6a737d; font-style: italic; }
+  .k, .kd, .kn, .kp, .kr, .kt { color: #d73a49; }
+  .nn { color: #6f42c1; }
+  .m, .mi, .mf { color: #005cc5; }
+  .o { color: #d73a49; }
+  .s, .s1, .s2 { color: #032f62; }
+}
+
 // Navigation
 .site-nav {
   background: $color-nav-bg;
@@ -196,12 +217,29 @@ code {
   padding: 0;
 
   .post-item {
+    display: flex;
+    gap: 1.25rem;
+    align-items: flex-start;
     margin-bottom: 1.5rem;
     padding-bottom: 1.5rem;
     border-bottom: 1px solid $color-border;
 
     &:last-child { border-bottom: none; }
   }
+
+  .post-thumb {
+    flex: 0 0 96px;
+
+    img {
+      display: block;
+      width: 96px;
+      height: 96px;
+      object-fit: cover;
+      border-radius: 6px;
+    }
+  }
+
+  .post-body { flex: 1; min-width: 0; }
 
   .post-date { color: $color-muted; font-size: 0.9rem; }
   .post-title {
