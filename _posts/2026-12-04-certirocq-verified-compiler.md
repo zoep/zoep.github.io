@@ -140,7 +140,7 @@ program.
 ### Down to assembly code
 
 A second theorem, in
-[`theories/Compiler/compile_io_correct.v`](https://github.com/CertiRocq/certirocq/blob/main/theories/Compiler/compile_io_correct.v),
+[`theories/Compiler/compile_io_correct.v`](https://github.com/CertiRocq/certirocq/blob/end-to-end/theories/Compiler/compile_io_correct.v),
 composes CertiRocq's proof with CompCert's. For a function `f : A -> B` on
 first-order data, CertiRocq generates a whole C program that reads a value `a`
 of type `A` from its standard input and prints the value of `f a`. If the input
