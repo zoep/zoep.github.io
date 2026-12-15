@@ -158,6 +158,42 @@ the [course repository](https://github.com/zoep/PL2/tree/main/lectures/Rocq).
   </div>
 </div>
 
+<div class="syllabus-entry">
+  <div class="entry-label">Section 9</div>
+  <div class="entry-body">
+    <div class="entry-title">Introduction to Haskell</div>
+    <div class="entry-desc">Purity, laziness, and types. Functions, tuples, lists, and user-defined data types. IO and debugging.</div>
+    <div class="entry-links">
+      <a href="https://github.com/zoep/PL2/blob/main/lectures/Haskell/src/Intro.hs">Notes (Intro.hs)</a>
+      <a href="https://github.com/zoep/PL2/blob/main/lectures/Haskell/src/SymbDiff.hs">Example (SymbDiff.hs)</a>
+    </div>
+  </div>
+</div>
+
+<div class="syllabus-entry">
+  <div class="entry-label">Section 10</div>
+  <div class="entry-body">
+    <div class="entry-title">Monads</div>
+    <div class="entry-desc">Type classes, kinds, and higher-kinded types. Functors and monads. The Maybe, Reader, and State monads, and monad transformers.</div>
+    <div class="entry-links">
+      <a href="{{ '/assets/courses/pl2/slides/10-monads.pdf' | relative_url }}">Slides (PDF)</a>
+      <a href="https://github.com/zoep/PL2/blob/main/lectures/Haskell/src/Typeclasses.hs">Haskell notes (Typeclasses.hs)</a>
+      <a href="https://github.com/zoep/PL2/blob/main/lectures/Rocq/notes_08_structures.v">Rocq notes (notes_08_structures.v)</a>
+    </div>
+  </div>
+</div>
+
+<div class="syllabus-entry">
+  <div class="entry-label">Section 11</div>
+  <div class="entry-body">
+    <div class="entry-title">QuickCheck</div>
+    <div class="entry-desc">Property-based testing. Properties, random generators, and the Arbitrary type class. Testing sorting, red-black trees, and a type checker.</div>
+    <div class="entry-links">
+      <a href="https://github.com/zoep/PL2/blob/main/lectures/Haskell/src/QuickCheck.hs">Notes (QuickCheck.hs)</a>
+    </div>
+  </div>
+</div>
+
 ## Assignments
 
 Read the instructions at the top of each file before you start. Only the tactics
