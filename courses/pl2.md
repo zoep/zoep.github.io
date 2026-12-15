@@ -261,12 +261,12 @@ is available in English and in Greek, and is submitted through Helios.
 </div>
 
 <div class="syllabus-entry">
-  <div class="entry-label">Assignment 7</div>
+  <div class="entry-label">Assignment 6</div>
   <div class="entry-body">
     <div class="entry-title">IMP++ Interpreter with Monads and Monad Transformers</div>
-    <div class="entry-desc">An interpreter for IMP++, with state, logging, errors, and non-determinism. First with a custom monad, then with monad transformers. 100 points. The archive also contains a cabal file. Follow the README inside and submit only <code>Assignment7.hs</code>.</div>
+    <div class="entry-desc">An interpreter for IMP++, with state, logging, errors, and non-determinism. First with a custom monad, then with monad transformers. 100 points. The archive also contains a cabal file. Follow the README inside and submit only <code>Assignment6.hs</code>.</div>
     <div class="entry-links">
-      <a href="{{ '/assets/courses/pl2/assignments/07/assignment7_eng.zip' | relative_url }}">assignment7_eng.zip (English)</a>
+      <a href="{{ '/assets/courses/pl2/assignments/06/assignment6_eng.zip' | relative_url }}">assignment6_eng.zip (English)</a>
     </div>
   </div>
 </div>
