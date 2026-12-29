@@ -275,7 +275,7 @@ is available in English and in Greek, and is submitted through Helios.
   <div class="entry-label">Assignment 7</div>
   <div class="entry-body">
     <div class="entry-title">Interpreter and Type Inference for MiniML</div>
-    <div class="entry-desc">A typechecker and an interpreter for MiniML. Lazy evaluation, type inference, let polymorphism, the value restriction, and testing with QuickCheck. This is a double assignment for 200 points. The archive contains a cabal project. Follow <code>ASSIGNMENT7.md</code> inside and submit only the files listed there.</div>
+    <div class="entry-desc">A typechecker and an interpreter for MiniML. Lazy and force implemented with references, type inference, let polymorphism, the value restriction, and testing with QuickCheck. This is a double assignment for 200 points. The archive contains a cabal project. Follow <code>ASSIGNMENT7.md</code> inside and submit only the files listed there.</div>
     <div class="entry-links">
       <a href="{{ '/assets/courses/pl2/assignments/07/assignment7_eng.zip' | relative_url }}">assignment7_eng.zip (English)</a>
     </div>
